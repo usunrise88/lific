@@ -20,7 +20,7 @@ The hook is `lific-inbox-hook` (POSIX sh + curl). Lific shapes the answer
 for the harness (`--fmt`), so the script stays the same everywhere. Install:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/usunrise88/lific/feat/feed-and-touch-board/integrations/agent-inbox/lific-inbox-hook \
+curl -fsSL https://raw.githubusercontent.com/usunrise88/lific/custom-feature-set/integrations/agent-inbox/lific-inbox-hook \
   -o ~/.local/bin/lific-inbox-hook && chmod +x ~/.local/bin/lific-inbox-hook
 ```
 
